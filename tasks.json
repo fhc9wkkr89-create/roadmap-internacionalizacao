@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03",
+ "lastUpdated": "2026-12-04",
  "gtm": "2026-12-10",
  "tasks": [
   {
@@ -164,7 +164,7 @@
    "phase": "f4",
    "title": "Copy dos anúncios em vídeo",
    "owner": "Estrategista",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-11-24",
    "deps": [
