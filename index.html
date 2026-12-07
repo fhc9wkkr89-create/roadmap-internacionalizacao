@@ -179,6 +179,8 @@ const OWNERS = {
   "Estrategista":{cls:"o-estr",color:"#ffb39f"}
 };
 const STRATEGIST_START = "2026-12-01";
+const EXTRA = ["#5E69C5","#9edc63","#2e3a99","#FF562F","#6b7280","#b7bdf0","#011337"]; let extraI = 0;
+function own(n){ if(!OWNERS[n]) OWNERS[n] = /^Ana\b/.test(n) ? {cls:"o-estr",color:"#ffb39f"} : {cls:"o-pdt",color:EXTRA[extraI++ % EXTRA.length]}; return OWNERS[n]; }
 let state = {gtm:"2026-12-02", tasks:[]};
 
 
@@ -202,7 +204,7 @@ const fmtShort = d => d.toLocaleDateString("pt-BR",{day:"2-digit",month:"short"}
 const today = (()=>{ const t=new Date(); return new Date(t.getFullYear(),t.getMonth(),t.getDate()); })();
 const daysBetween = (a,b) => Math.round((b-a)/MS);
 
-function due(t){ return t.fixed ? toD(t.fixed) : new Date(toD(state.gtm).getTime() - t.offset*MS); }
+function due(t){ return t.fixed ? toD(t.fixed) : new Date(toD(state.gtm).getTime() - (t.offset||0)*MS); }
 const byId = id => state.tasks.find(t=>t.id===id);
 
 function flags(t){
@@ -240,9 +242,9 @@ function render(){
       <div class="phase-head"><h4>${p.name}<small>${p.hint}</small></h4><div class="win">prazos de <b>${fmtShort(a)}</b> a <b>${fmtShort(b)}</b></div></div>
       <table><thead><tr><th></th><th>Descrição</th><th>Responsável</th><th>Prazo final</th><th class="h-imp">Impedido?</th><th>Alertas</th></tr></thead><tbody>
       ${ts.map(t=>{
-        const o = OWNERS[t.owner];
+        const o = own(t.owner);
         const deps = t.deps.map(id=>byId(id)).filter(Boolean).map(x=>x.title);
-        const when = fmt(due(t));
+        const when = t.fixed ? fmt(due(t)) : "sem prazo";
         return `<tr class="${t.done?"done":""}">
           <td class="chk"><span class="ck ${t.done?"on":""}" title="${t.done?"Concluído":"Pendente"}">${t.done?"✓":""}</span></td>
           <td class="desc">${esc(t.title)}${deps.length?`<span class="deps">depende de: ${deps.map(esc).join(", ")}</span>`:""}</td>
@@ -280,9 +282,9 @@ function renderTimeline(){
     const ts = state.tasks.filter(t=>t.phase===p.id);
     const ds = ts.map(due); const a = new Date(Math.min(...ds)), b = new Date(Math.max(...ds));
     const band = `<div class="tl-band" style="left:${pct(a)};width:calc(${pct(b)} - ${pct(a)});background:${p.color}"></div>`;
-    const dots = ts.map(t=>`<div class="tl-dot ${t.blocked&&!t.done?"blocked":""} ${t.done?"done":""}" style="left:${pct(due(t))};background:${OWNERS[t.owner].color}"
+    const dots = ts.map(t=>`<div class="tl-dot ${t.blocked&&!t.done?"blocked":""} ${t.done?"done":""}" style="left:${pct(due(t))};background:${own(t.owner).color}"
        data-tip="${esc(`<b>${t.title}</b><br>${t.owner} · ${fmt(due(t))}${t.blocked&&!t.done?" · impedido":""}${t.done?" · concluído":""}`)}"></div>`).join("");
-    return `<div class="tl-row"><div class="tl-label">${p.name.split(" · ")[1]}</div><div class="tl-track">${band}${dots}</div></div>`;
+    return `<div class="tl-row"><div class="tl-label">${p.name}</div><div class="tl-track">${band}${dots}</div></div>`;
   }).join("");
 
   const legend = Object.entries(OWNERS).filter(([n])=>state.tasks.some(t=>t.owner===n)).map(([n,o])=>`<span><i style="background:${o.color}"></i>${n}</span>`).join("");
