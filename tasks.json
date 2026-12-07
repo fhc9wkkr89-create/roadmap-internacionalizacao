@@ -1,7 +1,992 @@
 {
- "lastUpdated": "2026-12-04",
+ "lastUpdated": "2026-12-06",
  "gtm": "2026-12-10",
  "tasks": [
+  {
+   "id": "ativar",
+   "phase": "f1",
+   "title": "Ativar a seQura no produto (diretor da Hotmart / Isa)",
+   "owner": "Ana + André",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rqy"
+  },
+  {
+   "id": "grav",
+   "phase": "f3",
+   "title": "Gravar a VSL, os anúncios em vídeo e o vídeo de boas-vindas (07/12)",
+   "owner": "Pedro Sobral",
+   "done": false,
+   "blocked": false,
+   "deps": [
+    "dinam"
+   ],
+   "clickup_id": "86e3u792t",
+   "fixed": "2026-12-07"
+  },
+  {
+   "id": "hotmar",
+   "phase": "f1",
+   "title": "Hotmart: logotipo, checkout com o nome Subido Lab e contrato revisado",
+   "owner": "Ruany / Produto",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rqw"
+  },
+  {
+   "id": "checko",
+   "phase": "f1",
+   "title": "Checkouts: €3.000 à vista + seQura/Klarna + parcelamento 6×€530, testes e cupom 99,99%",
+   "owner": "Vic",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rqx"
+  },
+  {
+   "id": "areade",
+   "phase": "f1",
+   "title": "Área de membros: remover faixas e validar acesso dos compradores",
+   "owner": "Gustavo / Manuele",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr0"
+  },
+  {
+   "id": "skoole",
+   "phase": "f1",
+   "title": "Skool: espaço de conquistas, calendário das lives, Zoom e entrada/saída de alunos",
+   "owner": "Ruany + Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr1"
+  },
+  {
+   "id": "livesv",
+   "phase": "f1",
+   "title": "Lives: validar ter/qui 19h Madri, data de início, escala dos consultores e replays",
+   "owner": "Produto",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr2"
+  },
+  {
+   "id": "suport",
+   "phase": "f1",
+   "title": "Suporte ao aluno: canal (WhatsApp +1 754 226 1740 ou Skool), janela, SLA 1h e mensagem fora do horário",
+   "owner": "Operações",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr3"
+  },
+  {
+   "id": "onboar",
+   "phase": "f1",
+   "title": "Onboarding individual: jornada pós-compra, roteiro da call e quem conduz",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr4"
+  },
+  {
+   "id": "active",
+   "phase": "f1",
+   "title": "ActiveCampaign: lista de compradores, boas-vindas e régua das lives em espanhol",
+   "owner": "Ruany / Kethelen / Raquel",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr5"
+  },
+  {
+   "id": "testar",
+   "phase": "f1",
+   "title": "Testar a jornada completa do comprador (compra → acesso → e-mails → Skool)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr6"
+  },
+  {
+   "id": "videod",
+   "phase": "f1",
+   "title": "Vídeo de boas-vindas: fechar dúvidas do roteiro v5 e gravar",
+   "owner": "Pedro / Priscila",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr7",
+   "fixed": "2026-12-07"
+  },
+  {
+   "id": "formul",
+   "phase": "f2",
+   "title": "Formulário: critérios de qualificação, tirar \"Saltar\" e incluir pergunta de urgência",
+   "owner": "Ana + Cris",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rr9"
+  },
+  {
+   "id": "listad",
+   "phase": "f2",
+   "title": "Lista de espera: ENDPOINT, gatilhos da API, e-mail que aceita resposta e template na Meta",
+   "owner": "TI",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrb"
+  },
+  {
+   "id": "iclose",
+   "phase": "f2",
+   "title": "iClosed: agenda da Cris (Google Agenda, hoje/amanhã) e link de agendamento publicado e testado",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrc"
+  },
+  {
+   "id": "reunia",
+   "phase": "f2",
+   "title": "Reunião com a TI: banco de dados, UTMs e eventos de qualificação para a Meta",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrf"
+  },
+  {
+   "id": "aprova",
+   "phase": "f3",
+   "title": "Aprovar a VSL V2 final e substituir a aba VSL_CAP_02 no Doc",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrg"
+  },
+  {
+   "id": "gustav",
+   "phase": "f3",
+   "title": "Gustavo González (MX): entrevista, autorização e prints",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrh"
+  },
+  {
+   "id": "unific",
+   "phase": "f3",
+   "title": "Unificar o número de alunos (55 mil × 50 mil) em página, bio, VSL e pitch",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrj"
+  },
+  {
+   "id": "contas",
+   "phase": "f3",
+   "title": "Contas de anúncio internacionais separadas (com Rodinei e Júlia)",
+   "owner": "Giulia",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrk"
+  },
+  {
+   "id": "enviar",
+   "phase": "f5",
+   "title": "Enviar o briefing comercial à Cris como Google Doc",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrm"
+  },
+  {
+   "id": "basede",
+   "phase": "f5",
+   "title": "Base de leads para a Cris: CRM de 3.421 leads em Planilha Google + leads da lista de espera",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrn"
+  },
+  {
+   "id": "script",
+   "phase": "f5",
+   "title": "Script da call em espanhol + mapa de objeções da Espanha",
+   "owner": "Cris",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrp"
+  },
+  {
+   "id": "planil",
+   "phase": "f5",
+   "title": "Planilha de CRM com etapas e sequência de WhatsApp (confirmação, no-show, follow-up)",
+   "owner": "Cris",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrq"
+  },
+  {
+   "id": "primei",
+   "phase": "f5",
+   "title": "Primeiros contatos, agendamentos e primeira rodada de calls",
+   "owner": "Cris",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrr"
+  },
+  {
+   "id": "2venda",
+   "phase": "f5",
+   "title": "2 vendas em dezembro (€6.000 em contrato)",
+   "owner": "Meta",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrt"
+  },
+  {
+   "id": "embaix",
+   "phase": "f6",
+   "title": "Embaixadores: concluir envio das mensagens de WhatsApp",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmp"
+  },
+  {
+   "id": "embaix2",
+   "phase": "f6",
+   "title": "Embaixadores: documento com as perguntas da entrevista em espanhol",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmq"
+  },
+  {
+   "id": "embaix3",
+   "phase": "f6",
+   "title": "Embaixadores: fazer as entrevistas",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmr"
+  },
+  {
+   "id": "embaix4",
+   "phase": "f6",
+   "title": "Embaixadores: concluir o formulário de onboarding",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmt"
+  },
+  {
+   "id": "embaix5",
+   "phase": "f6",
+   "title": "Embaixadores: enviar a proposta por escrito e pedir o contrato (com direito de imagem)",
+   "owner": "Ana → Jurídico",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmu"
+  },
+  {
+   "id": "embaix6",
+   "phase": "f6",
+   "title": "Embaixadores: contrato e fluxo de assinatura prontos",
+   "owner": "Jurídico",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmv"
+  },
+  {
+   "id": "embaix7",
+   "phase": "f6",
+   "title": "Embaixadores: marcar reunião com a TI para o link de afiliação",
+   "owner": "Ana → Isa",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmw"
+  },
+  {
+   "id": "calend",
+   "phase": "f6",
+   "title": "Calendário mensal de lives com embaixadores a partir de janeiro",
+   "owner": "Ana → Isabela",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmx"
+  },
+  {
+   "id": "fotono",
+   "phase": "f4",
+   "title": "Foto nova de perfil do Pedro + conceito visual dos Instagrams ES e EN",
+   "owner": "Ana → Design",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmy"
+  },
+  {
+   "id": "cicape",
+   "phase": "f2",
+   "title": "Ciça: pedir informações do funil e do faturamento",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bmz"
+  },
+  {
+   "id": "iclose2",
+   "phase": "f3",
+   "title": "iClosed: definir as regras de desqualificação do funil da VSL",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn0"
+  },
+  {
+   "id": "sugeri",
+   "phase": "f1",
+   "title": "Sugerir banco de dados central para 2026",
+   "owner": "Ana → Gil",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn1"
+  },
+  {
+   "id": "cronog",
+   "phase": "f4",
+   "title": "Cronograma de vídeos do YouTube do Sobral (2 por mês a partir de janeiro)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn2"
+  },
+  {
+   "id": "cronog2",
+   "phase": "f4",
+   "title": "Cronograma de 15 dias de social media",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn3"
+  },
+  {
+   "id": "conclu",
+   "phase": "f3",
+   "title": "Concluir os criativos estáticos da VSL",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn4"
+  },
+  {
+   "id": "distri",
+   "phase": "f4",
+   "title": "Distribuição de conteúdo: selecionar os conteúdos",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn5"
+  },
+  {
+   "id": "follow",
+   "phase": "f2",
+   "title": "Follow-up do iClosed e do ManyChat (API)",
+   "owner": "Ana → Flávia",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn6"
+  },
+  {
+   "id": "marcar",
+   "phase": "f1",
+   "title": "Marcar reunião para apresentar o Vinícius Lima",
+   "owner": "Ana → Zilo",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn7"
+  },
+  {
+   "id": "passar",
+   "phase": "f5",
+   "title": "Passar o roteiro de onboarding",
+   "owner": "Ana → Cris",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn8"
+  },
+  {
+   "id": "docume",
+   "phase": "f1",
+   "title": "Documento central do Subido Lab",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn9"
+  },
+  {
+   "id": "planej",
+   "phase": "f1",
+   "title": "Planejamento: como faturar os 35 milhões",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bna"
+  },
+  {
+   "id": "conver",
+   "phase": "f3",
+   "title": "Conversar com o Rodinei: conta de anúncio separada, distribuição de conteúdo e verba",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bqv"
+  },
+  {
+   "id": "montar",
+   "phase": "f3",
+   "title": "Montar a estrutura do dashboard do Subido Lab para repassar ao time",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bqw"
+  },
+  {
+   "id": "confer",
+   "phase": "f5",
+   "title": "Conferir na planilha de links de pagamento se há link para México e Colômbia",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bqx"
+  },
+  {
+   "id": "assina",
+   "phase": "f2",
+   "title": "Assinar o ManyChat para liberar o funil de isca (manual de Google Ads)",
+   "owner": "Giulia/financeiro",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bqy"
+  },
+  {
+   "id": "projec",
+   "phase": "f7",
+   "title": "Projeção: fechar acordo da closer 1, ManyChat e premissas da planilha",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bt2"
+  },
+  {
+   "id": "organi",
+   "phase": "f4",
+   "title": "Orgânico: subir artes da live 409 e das 10 árvores, CTA no REEL_55 e legenda da Taynara",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bt4"
+  },
+  {
+   "id": "carros",
+   "phase": "f4",
+   "title": "Carrosséis do YouTube: decidir tom (22, 34, 46, 49) e confirmar dado",
+   "owner": "Ana + time do Pedro",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bt5"
+  },
+  {
+   "id": "youtub",
+   "phase": "f4",
+   "title": "YouTube faceless: escolher o estilo e corrigir o piloto (e apagar o rascunho na conta de anúncios do Jaime)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bt6"
+  },
+  {
+   "id": "encont",
+   "phase": "f1",
+   "title": "Encontrar o herói da Espanha e completar a prova social local",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bt7"
+  },
+  {
+   "id": "leadma",
+   "phase": "f4",
+   "title": "Lead magnet: manual de Google Ads em espanhol (refazer prints e escolher formato)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bt8"
+  },
+  {
+   "id": "bancod",
+   "phase": "f5",
+   "title": "Banco de cases: traduzir as frases dos 30 primeiros para espanhol e confirmar autorizações",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bt9"
+  },
+  {
+   "id": "preenc",
+   "phase": "f5",
+   "title": "Preencher os links da Central do vendedor",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bta"
+  },
+  {
+   "id": "remont",
+   "phase": "f1",
+   "title": "Remontar o documento central só com as definições aprovadas (sem datas, status nem salários)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btb"
+  },
+  {
+   "id": "aprova2",
+   "phase": "f1",
+   "title": "Aprovar e ativar a skill subido-lab (fonte única dos fatos do produto)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btc"
+  },
+  {
+   "id": "fecham",
+   "phase": "f1",
+   "title": "Fechamento das sessões paralelas: levar cada entrega ao Drive e ao ClickUp e arquivar",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btd"
+  },
+  {
+   "id": "padron",
+   "phase": "f3",
+   "title": "Padronizar nomes antigos (ficha técnica \"CST ESPANHOL\", Doc da VSL, artifacts \"CST ES\") para Subido Lab",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bte"
+  },
+  {
+   "id": "editar",
+   "phase": "f3",
+   "title": "Editar a VSL e os primeiros anúncios (depois da gravação de 07/12)",
+   "owner": "Edição",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btf",
+   "fixed": "2026-12-09"
+  },
+  {
+   "id": "subira",
+   "phase": "f3",
+   "title": "Subir as campanhas: estáticos no dia 10/12 e vídeos conforme a edição",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btg",
+   "fixed": "2026-12-10"
+  },
+  {
+   "id": "decidi",
+   "phase": "f1",
+   "title": "Decidir a política de garantia/desistência (UE: 14 dias) e colocar no contrato",
+   "owner": "André",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bth"
+  },
+  {
+   "id": "decidi2",
+   "phase": "f1",
+   "title": "Decidir quais consultores entram por permuta e quais são pagos",
+   "owner": "Ana Bartelli",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btj"
+  },
+  {
+   "id": "decidi3",
+   "phase": "f5",
+   "title": "Decidir a plataforma das calls (Meet ou Zoom) e se ficam gravadas",
+   "owner": "Cris",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btk"
+  },
+  {
+   "id": "decidi4",
+   "phase": "f5",
+   "title": "Decidir o CRM definitivo (equipe parceira)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btm"
+  },
+  {
+   "id": "decidi5",
+   "phase": "f6",
+   "title": "Decidir a tabela de comissão dos embaixadores (A: 8/10/12% ou B: 10/12,5/15%)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btn"
+  },
+  {
+   "id": "decidi6",
+   "phase": "f3",
+   "title": "Decidir a nomenclatura dos anúncios (país ES + prefixo SLAB) antes de subir as campanhas",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btp"
+  },
+  {
+   "id": "decidi7",
+   "phase": "f5",
+   "title": "Decidir quantas indicações pedir na call e quanto a closer recebe por venda de referido",
+   "owner": "Ana + Cris",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btq"
+  },
+  {
+   "id": "decidi8",
+   "phase": "f7",
+   "title": "Decidir o critério para subir o preço para 3.500 euros",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btr"
+  },
+  {
+   "id": "decidi9",
+   "phase": "f7",
+   "title": "Decidir preço e moeda para México, Colômbia e EUA",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btt"
+  },
+  {
+   "id": "decidi10",
+   "phase": "f6",
+   "title": "Decidir gatilhos de contratação (diretor de orgânico, 2º closer, SDR) e plano do gestor de embaixadores",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btu"
+  },
+  {
+   "id": "decidi11",
+   "phase": "f5",
+   "title": "Decidir a rotina do closer e as metas mensais a partir de janeiro",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btv"
+  },
+  {
+   "id": "decidi12",
+   "phase": "f5",
+   "title": "Decidir quem acessa a pasta RESTRITO (CRM e leads) e dar acesso à Cris",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btw"
+  },
+  {
+   "id": "embaix8",
+   "phase": "f6",
+   "title": "Embaixadores: desenhar o fluxo de onboarding do embaixador",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btx"
+  },
+  {
+   "id": "embaix9",
+   "phase": "f6",
+   "title": "Embaixadores: contrato (comissão, uso de imagem e história, regras de comunicação, encerramento)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bty"
+  },
+  {
+   "id": "embaix10",
+   "phase": "f6",
+   "title": "Embaixadores: link de afiliação e rastreamento pela lista de espera",
+   "owner": "Ana + TI",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btz"
+  },
+  {
+   "id": "embaix11",
+   "phase": "f6",
+   "title": "Embaixadores: fluxo de pagamento da comissão (liberada 30 dias após a venda; moeda, meio, invoice)",
+   "owner": "Ana + financeiro",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bu0"
+  },
+  {
+   "id": "embaix12",
+   "phase": "f6",
+   "title": "Embaixadores: criar o grupo de WhatsApp e colar o link no Kit del embajador",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bu1"
+  },
+  {
+   "id": "embaix13",
+   "phase": "f6",
+   "title": "Embaixadores: painel para janeiro (leads indicados, quem comprou, comissão)",
+   "owner": "Ana + TI",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bu2"
+  },
+  {
+   "id": "embaix14",
+   "phase": "f6",
+   "title": "Embaixadores: completar o Kit del embajador v1",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bu3"
+  },
+  {
+   "id": "embaix15",
+   "phase": "f6",
+   "title": "Embaixadores: definir prêmios por engajamento e por matrículas",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bu4"
+  },
+  {
+   "id": "fix",
+   "phase": "f4",
+   "title": "Posts fixados para a nova audiência (jornada, provas sociais, CTA da lista)",
+   "owner": "Estrategista",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc59yy",
+   "fixed": "2026-11-24"
+  },
+  {
+   "id": "lm",
+   "phase": "f4",
+   "title": "Lead magnet: soltar o funil de isca com o manual de Google Ads (impedido: falta a conta do ManyChat)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": true,
+   "deps": [],
+   "clickup_id": "1dfd3mc59yz",
+   "fixed": "2026-12-11"
+  },
+  {
+   "id": "icd",
+   "phase": "f2",
+   "title": "Desenhar e implementar as automações do funil no iClosed",
+   "owner": "Estrategista",
+   "done": false,
+   "blocked": true,
+   "deps": [
+    "funil"
+   ],
+   "clickup_id": "1dfd3mc59z4",
+   "fixed": "2026-11-26"
+  },
+  {
+   "id": "dist",
+   "phase": "f4",
+   "title": "Iniciar a distribuição de conteúdo",
+   "owner": "Estrategista",
+   "done": false,
+   "blocked": false,
+   "deps": [
+    "budget"
+   ],
+   "clickup_id": "1dfd3mc5kbq",
+   "fixed": "2026-11-30"
+  },
+  {
+   "id": "progra",
+   "phase": "f2",
+   "title": "Programar página de captura e obrigado",
+   "owner": "Time de Mkt",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "86e3u792p"
+  },
+  {
+   "id": "copydo",
+   "phase": "f3",
+   "title": "Copy dos criativos estáticos",
+   "owner": "Estrategista",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "86e3u7bd9"
+  },
+  {
+   "id": "implem",
+   "phase": "f5",
+   "title": "Implementar funil de qualificação para agendamento (iClosed → eventos Meta) | após início da captação",
+   "owner": "Ana",
+   "done": false,
+   "blocked": true,
+   "deps": [],
+   "clickup_id": "1dfd3mc38jr"
+  },
+  {
+   "id": "alinha",
+   "phase": "f2",
+   "title": "Alinhar: política de dados no site e no formulário da lista de espera (RGPD)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc5kc1"
+  },
+  {
+   "id": "crm",
+   "phase": "f5",
+   "title": "Marcar a reunião sobre CRM com atendimento por WhatsApp com o Lima (até sexta 11/12)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc33dy",
+   "fixed": "2026-12-11"
+  },
+  {
+   "id": "alinha2",
+   "phase": "f5",
+   "title": "Alinhar com a Pri: metas + parceiro de infraestrutura do comercial",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc5kbu"
+  },
+  {
+   "id": "alinha3",
+   "phase": "f7",
+   "title": "Alinhar: tributação e cenário de migrar a empresa para o Uruguai (avaliar no 3º/4º mês)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc5kby"
+  },
+  {
+   "id": "alinha4",
+   "phase": "f1",
+   "title": "Alinhar: contrato do produto (termos de uso e de compra do aluno)",
+   "owner": "Ana",
+   "done": false,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc5kbw"
+  },
   {
    "id": "lepag",
    "phase": "f1",
@@ -18,7 +1003,7 @@
    "phase": "f1",
    "title": "Definir o nome final do produto (confirmar se vai ser Comunidade Subindo)",
    "owner": "Time de Pdt",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-11-27",
    "deps": [],
@@ -101,41 +1086,6 @@
    "clickup_id": "1dfd3mc59yx"
   },
   {
-   "id": "fix",
-   "phase": "f2",
-   "title": "Posts fixados para a nova audiência (jornada, provas sociais, CTA da lista)",
-   "owner": "Estrategista",
-   "done": false,
-   "blocked": false,
-   "fixed": "2026-11-24",
-   "deps": [],
-   "clickup_id": "1dfd3mc59yy"
-  },
-  {
-   "id": "dist",
-   "phase": "f2",
-   "title": "Iniciar a distribuição de conteúdo",
-   "owner": "Estrategista",
-   "done": false,
-   "blocked": false,
-   "fixed": "2026-11-30",
-   "deps": [
-    "budget"
-   ],
-   "clickup_id": "1dfd3mc5kbq"
-  },
-  {
-   "id": "lm",
-   "phase": "f3",
-   "title": "Definir os lead magnets (base atual e base nova)",
-   "owner": "Estrategista",
-   "done": false,
-   "blocked": false,
-   "fixed": "2026-11-27",
-   "deps": [],
-   "clickup_id": "1dfd3mc59yz"
-  },
-  {
    "id": "vsl",
    "phase": "f4",
    "title": "Copy da VSL (enviada para revisão)",
@@ -177,31 +1127,18 @@
    "phase": "f4",
    "title": "Definir a dinâmica de gravação do Pedro e marcar a data",
    "owner": "Giulia Junqueira",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-11-25",
    "deps": [],
    "clickup_id": "1dfd3mc59z1"
   },
   {
-   "id": "grav",
-   "phase": "f4",
-   "title": "Pedro gravar os criativos e a VSL (ideal na quinta, para dar tempo de editar)",
-   "owner": "Giulia Junqueira",
-   "done": false,
-   "blocked": false,
-   "fixed": "2026-11-30",
-   "deps": [
-    "dinam"
-   ],
-   "clickup_id": "86e3u792t"
-  },
-  {
    "id": "budget",
    "phase": "f4",
    "title": "Aprovação do budget",
    "owner": "Giulia Junqueira",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-11-27",
    "deps": [],
@@ -219,35 +1156,11 @@
    "clickup_id": "1dfd3mc59z2"
   },
   {
-   "id": "icd",
-   "phase": "f5",
-   "title": "Desenhar e implementar as automações do funil no iClosed",
-   "owner": "Estrategista",
-   "done": false,
-   "blocked": false,
-   "fixed": "2026-11-26",
-   "deps": [
-    "funil"
-   ],
-   "clickup_id": "1dfd3mc59z4"
-  },
-  {
-   "id": "crm",
-   "phase": "f5",
-   "title": "Reunião sobre CRM com atendimento por WhatsApp (com Vinícius Lima)",
-   "owner": "Estrategista",
-   "done": false,
-   "blocked": false,
-   "fixed": "2026-11-26",
-   "deps": [],
-   "clickup_id": "1dfd3mc33dy"
-  },
-  {
    "id": "contr",
    "phase": "f6",
    "title": "Contratação do time de vendas",
    "owner": "Giulia Junqueira",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-11-28",
    "deps": [],
@@ -258,7 +1171,7 @@
    "phase": "f6",
    "title": "Reunião com o time de vendas para revisar o fluxo de abordagem",
    "owner": "Estrategista",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-12-02",
    "deps": [
@@ -283,7 +1196,7 @@
    "phase": "f5",
    "title": "Follow-up com a Júlia: vídeo de boas-vindas ainda não atualizado com o HeyGen",
    "owner": "Estrategista",
-   "done": false,
+   "done": true,
    "blocked": false,
    "offset": 0,
    "deps": [],
