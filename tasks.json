@@ -5,8 +5,8 @@
   {
    "id": "ativar",
    "phase": "f1",
-   "title": "Ativar a seQura no produto (diretor da Hotmart / Isa)",
-   "owner": "Ana + André",
+   "title": "Ativar a seQura no produto (diretor da Hotmart, Isa)",
+   "owner": "Ana",
    "done": false,
    "blocked": false,
    "deps": [],
@@ -58,8 +58,8 @@
   {
    "id": "skoole",
    "phase": "f1",
-   "title": "Skool: espaço de conquistas, calendário das lives, Zoom e entrada/saída de alunos",
-   "owner": "Ruany + Ana",
+   "title": "Skool: espaço de conquistas, calendário das lives, Zoom e entrada e saída de alunos",
+   "owner": "Ruany",
    "done": false,
    "blocked": false,
    "deps": [],
@@ -78,8 +78,8 @@
   {
    "id": "suport",
    "phase": "f1",
-   "title": "Suporte ao aluno: canal (WhatsApp +1 754 226 1740 ou Skool), janela, SLA 1h e mensagem fora do horário",
-   "owner": "Operações",
+   "title": "Suporte ao aluno no Skool: janela, SLA e mensagem fora do horário",
+   "owner": "Ruany",
    "done": false,
    "blocked": false,
    "deps": [],
@@ -119,22 +119,12 @@
    "id": "videod",
    "phase": "f1",
    "title": "Vídeo de boas-vindas: fechar dúvidas do roteiro v5 e gravar",
-   "owner": "Pedro / Priscila",
+   "owner": "Pedro + Isabela",
    "done": false,
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc6rr7",
    "fixed": "2026-12-07"
-  },
-  {
-   "id": "formul",
-   "phase": "f2",
-   "title": "Formulário: critérios de qualificação, tirar \"Saltar\" e incluir pergunta de urgência",
-   "owner": "Ana + Cris",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc6rr9"
   },
   {
    "id": "listad",
@@ -167,16 +157,6 @@
    "clickup_id": "1dfd3mc6rrf"
   },
   {
-   "id": "aprova",
-   "phase": "f3",
-   "title": "Aprovar a VSL V2 final e substituir a aba VSL_CAP_02 no Doc",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc6rrg"
-  },
-  {
    "id": "gustav",
    "phase": "f3",
    "title": "Gustavo González (MX): entrevista, autorização e prints",
@@ -185,16 +165,6 @@
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc6rrh"
-  },
-  {
-   "id": "unific",
-   "phase": "f3",
-   "title": "Unificar o número de alunos (55 mil × 50 mil) em página, bio, VSL e pitch",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc6rrj"
   },
   {
    "id": "contas",
@@ -215,16 +185,6 @@
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc6rrm"
-  },
-  {
-   "id": "basede",
-   "phase": "f5",
-   "title": "Base de leads para a Cris: CRM de 3.421 leads em Planilha Google + leads da lista de espera",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc6rrn"
   },
   {
    "id": "script",
@@ -357,36 +317,6 @@
    "clickup_id": "1dfd3mc9bmy"
   },
   {
-   "id": "cicape",
-   "phase": "f2",
-   "title": "Ciça: pedir informações do funil e do faturamento",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bmz"
-  },
-  {
-   "id": "iclose2",
-   "phase": "f3",
-   "title": "iClosed: definir as regras de desqualificação do funil da VSL",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bn0"
-  },
-  {
-   "id": "sugeri",
-   "phase": "f1",
-   "title": "Sugerir banco de dados central para 2026",
-   "owner": "Ana → Gil",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bn1"
-  },
-  {
    "id": "cronog",
    "phase": "f4",
    "title": "Cronograma de vídeos do YouTube do Sobral (2 por mês a partir de janeiro)",
@@ -417,19 +347,9 @@
    "clickup_id": "1dfd3mc9bn4"
   },
   {
-   "id": "distri",
-   "phase": "f4",
-   "title": "Distribuição de conteúdo: selecionar os conteúdos",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bn5"
-  },
-  {
    "id": "follow",
    "phase": "f2",
-   "title": "Follow-up do iClosed e do ManyChat (API)",
+   "title": "ManyChat e iClosed: assinar o ManyChat, follow-up da API e liberar o funil de isca",
    "owner": "Ana → Flávia",
    "done": false,
    "blocked": false,
@@ -440,7 +360,7 @@
    "id": "marcar",
    "phase": "f1",
    "title": "Marcar reunião para apresentar o Vinícius Lima",
-   "owner": "Ana → Zilo",
+   "owner": "Ana → Zillo",
    "done": false,
    "blocked": false,
    "deps": [],
@@ -455,36 +375,6 @@
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc9bn8"
-  },
-  {
-   "id": "docume",
-   "phase": "f1",
-   "title": "Documento central do Subido Lab",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bn9"
-  },
-  {
-   "id": "planej",
-   "phase": "f1",
-   "title": "Planejamento: como faturar os 35 milhões",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bna"
-  },
-  {
-   "id": "conver",
-   "phase": "f3",
-   "title": "Conversar com o Rodinei: conta de anúncio separada, distribuição de conteúdo e verba",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bqv"
   },
   {
    "id": "montar",
@@ -505,56 +395,6 @@
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc9bqx"
-  },
-  {
-   "id": "assina",
-   "phase": "f2",
-   "title": "Assinar o ManyChat para liberar o funil de isca (manual de Google Ads)",
-   "owner": "Giulia/financeiro",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bqy"
-  },
-  {
-   "id": "projec",
-   "phase": "f7",
-   "title": "Projeção: fechar acordo da closer 1, ManyChat e premissas da planilha",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bt2"
-  },
-  {
-   "id": "organi",
-   "phase": "f4",
-   "title": "Orgânico: subir artes da live 409 e das 10 árvores, CTA no REEL_55 e legenda da Taynara",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bt4"
-  },
-  {
-   "id": "carros",
-   "phase": "f4",
-   "title": "Carrosséis do YouTube: decidir tom (22, 34, 46, 49) e confirmar dado",
-   "owner": "Ana + time do Pedro",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bt5"
-  },
-  {
-   "id": "youtub",
-   "phase": "f4",
-   "title": "YouTube faceless: escolher o estilo e corrigir o piloto (e apagar o rascunho na conta de anúncios do Jaime)",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bt6"
   },
   {
    "id": "encont",
@@ -597,26 +437,6 @@
    "clickup_id": "1dfd3mc9bta"
   },
   {
-   "id": "remont",
-   "phase": "f1",
-   "title": "Remontar o documento central só com as definições aprovadas (sem datas, status nem salários)",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9btb"
-  },
-  {
-   "id": "aprova2",
-   "phase": "f1",
-   "title": "Aprovar e ativar a skill subido-lab (fonte única dos fatos do produto)",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9btc"
-  },
-  {
    "id": "fecham",
    "phase": "f1",
    "title": "Fechamento das sessões paralelas: levar cada entrega ao Drive e ao ClickUp e arquivar",
@@ -625,16 +445,6 @@
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc9btd"
-  },
-  {
-   "id": "padron",
-   "phase": "f3",
-   "title": "Padronizar nomes antigos (ficha técnica \"CST ESPANHOL\", Doc da VSL, artifacts \"CST ES\") para Subido Lab",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9bte"
   },
   {
    "id": "editar",
@@ -709,44 +519,14 @@
    "clickup_id": "1dfd3mc9btn"
   },
   {
-   "id": "decidi6",
-   "phase": "f3",
-   "title": "Decidir a nomenclatura dos anúncios (país ES + prefixo SLAB) antes de subir as campanhas",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9btp"
-  },
-  {
    "id": "decidi7",
    "phase": "f5",
-   "title": "Decidir quantas indicações pedir na call e quanto a closer recebe por venda de referido",
+   "title": "Decidir quanto a closer recebe por venda de referido (pedir 10 indicações na call)",
    "owner": "Ana + Cris",
    "done": false,
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc9btq"
-  },
-  {
-   "id": "decidi8",
-   "phase": "f7",
-   "title": "Decidir o critério para subir o preço para 3.500 euros",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9btr"
-  },
-  {
-   "id": "decidi9",
-   "phase": "f7",
-   "title": "Decidir preço e moeda para México, Colômbia e EUA",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc9btt"
   },
   {
    "id": "decidi10",
@@ -883,8 +663,8 @@
   {
    "id": "icd",
    "phase": "f2",
-   "title": "Desenhar e implementar as automações do funil no iClosed",
-   "owner": "Estrategista",
+   "title": "Implementar as automações do funil no iClosed (impedido: aguardando a aprovação da conta)",
+   "owner": "Ana",
    "done": false,
    "blocked": true,
    "deps": [
@@ -958,16 +738,6 @@
    "fixed": "2026-12-11"
   },
   {
-   "id": "alinha2",
-   "phase": "f5",
-   "title": "Alinhar com a Pri: metas + parceiro de infraestrutura do comercial",
-   "owner": "Ana",
-   "done": false,
-   "blocked": false,
-   "deps": [],
-   "clickup_id": "1dfd3mc5kbu"
-  },
-  {
    "id": "alinha3",
    "phase": "f7",
    "title": "Alinhar: tributação e cenário de migrar a empresa para o Uruguai (avaliar no 3º/4º mês)",
@@ -980,12 +750,72 @@
   {
    "id": "alinha4",
    "phase": "f1",
-   "title": "Alinhar: contrato do produto (termos de uso e de compra do aluno)",
-   "owner": "Ana",
+   "title": "Contrato do produto (termos de uso e de compra do aluno)",
+   "owner": "André",
    "done": false,
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc5kbw"
+  },
+  {
+   "id": "aprova",
+   "phase": "f3",
+   "title": "Aprovar a VSL V2 final e substituir a aba VSL_CAP_02 no Doc",
+   "owner": "Ana",
+   "done": true,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrg"
+  },
+  {
+   "id": "basede",
+   "phase": "f5",
+   "title": "Base de leads para a Cris: CRM de 3.421 leads em Planilha Google + leads da lista de espera",
+   "owner": "Ana",
+   "done": true,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc6rrn"
+  },
+  {
+   "id": "docume",
+   "phase": "f1",
+   "title": "Documento central do Subido Lab",
+   "owner": "Ana",
+   "done": true,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9bn9"
+  },
+  {
+   "id": "remont",
+   "phase": "f1",
+   "title": "Remontar o documento central só com as definições aprovadas (sem datas, status nem salários)",
+   "owner": "Ana",
+   "done": true,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btb"
+  },
+  {
+   "id": "aprova2",
+   "phase": "f1",
+   "title": "Aprovar e ativar a skill subido-lab (fonte única dos fatos do produto)",
+   "owner": "Ana",
+   "done": true,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btc"
+  },
+  {
+   "id": "decidi6",
+   "phase": "f3",
+   "title": "Nomenclatura dos anúncios: ES (idioma espanhol) + prefixo SLAB",
+   "owner": "Ana",
+   "done": true,
+   "blocked": false,
+   "deps": [],
+   "clickup_id": "1dfd3mc9btp"
   },
   {
    "id": "lepag",
