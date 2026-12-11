@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-09",
+ "lastUpdated": "2026-12-11",
  "gtm": "2026-12-10",
  "tasks": [
   {
@@ -818,7 +818,7 @@
    "phase": "f1",
    "title": "Contrato do produto (termos de uso e de compra do aluno)",
    "owner": "André",
-   "done": false,
+   "done": true,
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc5kbw"
