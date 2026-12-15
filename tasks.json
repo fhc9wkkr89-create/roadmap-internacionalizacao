@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14",
+ "lastUpdated": "2026-12-15",
  "gtm": "2026-12-10",
  "tasks": [
   {
@@ -7,7 +7,7 @@
    "phase": "f6",
    "title": "Embaixadores: definir prêmios por engajamento e por matrículas",
    "owner": "Ana",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2027-01-11",
    "deps": [],
@@ -839,7 +839,7 @@
    "phase": "f2",
    "title": "Implementar as automações do funil no iClosed (impedido: aguardando a aprovação da conta)",
    "owner": "Ana",
-   "done": false,
+   "done": true,
    "blocked": true,
    "fixed": "2026-11-26",
    "deps": [],
@@ -874,7 +874,7 @@
    "owner": "Ana",
    "done": false,
    "blocked": true,
-   "fixed": "2026-11-26",
+   "fixed": "2026-12-28",
    "deps": [],
    "clickup_id": "1dfd3mc38jr"
   },
