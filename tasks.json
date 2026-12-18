@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-15",
+ "lastUpdated": "2026-12-18",
  "gtm": "2026-12-10",
  "tasks": [
   {
@@ -191,7 +191,7 @@
    "phase": "f3",
    "title": "Subir as campanhas: estáticos no dia 10/12 e vídeos conforme a edição",
    "owner": "Ana",
-   "done": false,
+   "done": true,
    "blocked": false,
    "deps": [],
    "clickup_id": "1dfd3mc9btg"
@@ -655,7 +655,7 @@
    "phase": "f1",
    "title": "Testar a jornada completa do comprador (compra → acesso → e-mails → Skool)",
    "owner": "Ana",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-12-09",
    "deps": [],
@@ -666,7 +666,7 @@
    "phase": "f1",
    "title": "ActiveCampaign: lista de compradores, boas-vindas e régua das lives em espanhol",
    "owner": "Ruany / Kethelen / Raquel",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-12-07",
    "deps": [],
