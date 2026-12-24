@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-24",
  "gtm": "2026-12-10",
  "tasks": [
   {
@@ -435,7 +435,7 @@
    "phase": "f6",
    "title": "Embaixadores: concluir o formulário de onboarding",
    "owner": "Ana",
-   "done": false,
+   "done": true,
    "blocked": false,
    "fixed": "2026-12-06",
    "deps": [],
